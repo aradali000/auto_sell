@@ -21,7 +21,7 @@ with a TUI powered by [blessed](https://github.com/chjj/blessed).
 ## Install
 
 ```bash
-git clone https://aradali000/auto_sell
+git clone https://github.com/aradali000/auto_sell.git
 cd arad-bot
 npm install
 cp config.example.json config.json   # optional
