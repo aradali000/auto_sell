@@ -1,0 +1,11 @@
+{
+  "name": "arad-netanyahu-bot",
+  "version": "6.4.0",
+  "main": "bot.js",
+  "scripts": { "start": "node bot.js" },
+  "dependencies": {
+    "mineflayer": "^4.39.0",
+    "blessed": "^0.1.81"
+  },
+  "engines": { "node": ">=18" }
+}
