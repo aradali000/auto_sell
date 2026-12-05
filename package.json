@@ -1,5 +1,5 @@
 {
-  "name": "arad-netanyahu-bot",
+  "name": "arad-bot",
   "version": "6.4.0",
   "main": "bot.js",
   "scripts": { "start": "node bot.js" },
