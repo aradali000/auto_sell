@@ -22,9 +22,13 @@ with a TUI powered by [blessed](https://github.com/chjj/blessed).
 
 ```bash
 git clone https://github.com/aradali000/auto_sell.git
-cd arad-bot
+cd auto_sell
 npm install
-cp config.example.json config.json   # optional
+# macOS / Linux
+cp config.example.json config.json
+
+# Windows (CMD)
+copy config.example.json config.json
 npm start
 First run asks for username / server / port. These go to lastConfig.json
 (gitignored) and are reused next time.
